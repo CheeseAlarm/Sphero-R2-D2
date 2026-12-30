@@ -1,0 +1,14 @@
+{
+  "name": "Astro Remote",
+  "short_name": "Astro Remote",
+  "description": "A free, public domain controller for Sphero's R2-D2 and R2-Q5 droids.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#e6ebf2",
+  "theme_color": "#1d4fc4",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
