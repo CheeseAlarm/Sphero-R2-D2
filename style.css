@@ -110,3 +110,4 @@ dialog.tall[open] { background: var(--ground); max-height: 80dvh; } .scroll { ov
 }
 @media (orientation: landscape) and (max-height: 480px) { header { min-height: 46px; } nav a { flex-direction: row; justify-content: center; gap: 6px; padding: 4px 0; } nav svg { width: 20px; height: 20px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+.log { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; text-align: left; font-size: 12px; user-select: text; -webkit-user-select: text; }

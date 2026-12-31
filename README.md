@@ -3,7 +3,7 @@
 A free web app that controls Sphero's R2-D2 and R2-Q5, for people whose droid outlived its official app.
 No payment, ads, account, tracking or installation. Public domain.
 
-> **Status:** tested against a simulated droid that speaks the published protocol. Not yet confirmed on a real one.
+> **Status:** tested against a simulated droid that speaks the published protocol. It has connected to a real droid from Edge on Windows; the rest is not yet confirmed on one.
 
 ## Open it
 
@@ -12,7 +12,7 @@ No payment, ads, account, tracking or installation. Public domain.
 | iPhone, iPad | [Bluefy](https://apps.apple.com/app/id1492822055) (free). Safari and Chrome on iOS have no Web Bluetooth. |
 | Android, Windows, Mac, ChromeOS | Chrome or Edge |
 
-Set the droid on its charger for a moment to wake it, then press **Connect my droid**. No droid nearby? Press **Try demo mode**.
+Set the droid on its charger for a moment to wake it, then press **Connect my droid**. A droid connects to one device at a time. No droid nearby? Press **Try demo mode**.
 
 ## What it does
 
